@@ -19,9 +19,6 @@ This dashboard provides insights into employee data and workforce trends.
 - Job Role Analysis
 - Attrition Analysis
 
-## Dashboard Preview
-(Add Dashboard Screenshot Here)
-
 ## Key Insights
 - Attrition Rate: 25%
 - Average Salary: 82.93K
